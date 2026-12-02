@@ -1,0 +1,2 @@
+[functions.matchmake]
+verify_jwt = true
